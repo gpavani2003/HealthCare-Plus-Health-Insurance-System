@@ -103,6 +103,6 @@ This project demonstrates full-stack development using React, Java, Spring Boot,
 
 ## 👩‍🎓 Author
 
-**Bhagyasree**
+**Gottiveeti Pavani**
 
-GitHub: https://github.com/kannadabhagya04-commits
+GitHub: https://github.com/gpavani2003
